@@ -9,7 +9,7 @@ const int UNLOCKED_PERCENT = 0;
 const int BUTTON_PIN = 21;
 const int SERVO_PIN = 9;
 const int RED_PIN = 18; // pins for the RGB led, don't need a blue pin since we only need red and green for the reaction test.
-const int GREEN_PIN = 19;
+const int GREEN_PIN = 17;
 int positionPercent = 0;
 bool reactionSet = false;
 bool reactionPassed = false; // vars for passed tests.
@@ -55,8 +55,8 @@ char lineBuffer[LINE_BUFFER_SIZE];
 size_t lineLength = 0;
 // variables for eye tracking gaze analysis
 const unsigned long ANALYSIS_DURATION_MS = 8000;
-const bool EYE_TEST_ENABLED = true;        // set to false to skip the eye test, e.g. when the eye tracker isn't connected
-const int NYSTAGMUS_PASS_SCORE = 4;        // smoothness score (1-5) needed to pass. Tune this with a few sober test runs.
+const bool EYE_TEST_ENABLED = true;       // set to false to skip the eye test, e.g. when the eye tracker isn't connected
+const int NYSTAGMUS_PASS_SCORE = 3;        // smoothness score (1-5) needed to pass.
 const unsigned int MIN_GAZE_SAMPLES = 20;  // fewer valid gaze samples than this during the test = not enough data
 const bool GAZE_DEBUG = false;             // true prints every gaze sample to the Serial Monitor
 float previousX = 0.0f;
